@@ -8,4 +8,6 @@ http://stackoverflow.com/questions/27586940/ruby-gmail-uncaught-exception-534-5-
 
 http://stackoverflow.com/questions/9269306/rails-3-action-mailer-uninitialized-constant
 
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
 
